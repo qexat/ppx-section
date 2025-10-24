@@ -1,0 +1,6 @@
+(library
+ (public_name ppx-section)
+ (name ppx_section)
+ (kind ppx_rewriter)
+ (libraries ppxlib)
+ (wrapped false))
